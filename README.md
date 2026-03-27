@@ -17,7 +17,7 @@ Agentic MESI Cache Coherence: The novel adaptation of the hardware MESI protocol
 Hardware-Agnostic Transport (ulma_transport_core): The unique abstraction layer allowing the system to seamlessly degrade from physical Zero-Copy RDMA (using InfiniBand Verbs and atomic CAS instructions) to NATS JetStream without altering business logic.
 Cross-Language AST to CPG Synchronization: The pipeline utilizing distributed NATS messaging to synchronize AST parsing (Rust/Python/JS/C) into a unified, performance-optimized Code Property Graph across distributed nodes.
 Graph Interpreter & Translator Pipelines: The specific architectural patterns combining NATS, gRPC, and hybrid retrieval logic for agentic code understanding.
-Any recent publications claiming original invention of these highly specific intersections—especially those lacking verifiable institutional affiliations, open-source implementations, or verifiable commit histories prior to January 2026—are currently under investigation for academic misconduct.
+Any recent preprints (e.g., those appearing on arXiv around March 2026) claiming original invention... are currently under formal DMCA takedown proceedings and investigation for academic misconduct.
 
 2. What is ULMA?
 ULMA (Universal Large Language Model Memory Architecture) is a production-grade, strongly consistent, and cloud-native distributed memory foundation designed specifically for Long-Horizon Agentic Tasks.
